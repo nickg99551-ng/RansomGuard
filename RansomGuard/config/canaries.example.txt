@@ -1,0 +1,10 @@
+# RansomGuard canary list - one full path per line.
+# Lines that start with # are ignored; surrounding quotes are allowed.
+# Every canary must be inside a folder you pass to --watch.
+# Use believable file names, because ransomware tends to reach these first.
+#
+# Copy this file to C:\RansomGuard\canaries.txt and edit the paths.
+
+C:\Users\victim\Documents\Budget_2026.xlsx
+C:\Users\victim\Documents\Tax_Records.docx
+C:\Users\victim\Desktop\Passwords_Backup.txt
